@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Exuomi</title>
+    <link rel="stylesheet" href="/Users/Tony Fang/Downloads/exuomi_portfolio/assets/css/font.css" />
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+
+        }
+        .header{
+            height: 6rem;
+            display: flex;
+            align-items: center;
+
+
+        }
+        .logo{
+            text-decoration: none;
+            font-size: 40px;
+            font-weight: 100;
+            margin-left: 30px;
+            color:black;
+            
+
+        }
+        .logo:hover{
+           color:blue;
+        }
+
+        .sticky{
+            position: fixed;
+            top: o;
+            width: 100%;
+        }
+
+    .mainpic {
+      display: flex;
+      gap: 40px;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 20px;
+      align-items: center;
+    }
+
+
+
+    .main-image {
+      width: 75%;
+      padding-top: 8rem;
+      height: auto;
+      display: block;
+    }
+
+
+    .dots {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 12px;
+      padding: 0;
+      list-style: none;
+    }
+    .dots button {
+        background: none;
+        border: none;
+        padding: 0;
+        cursor: pointer;
+        font-size: 18px;
+        color: #bbb;
+    }
+    .dots button.active {  color: #000;  }
+    .info{
+        font-family: BSerif;
+    }
+    .info h1 { margin-top: 0; }
+    .size { font-size: 1.2rem; margin-bottom: 20px; }
+
+    @media (max-width: 768px) {
+      .mainpic {
+        flex-direction: column;
+        gap: 20px;
+      }
+    }
+
+    </style>
+
+</head>
+
+<body>
+    <nav class="topnav">
+        <nav class="header" id="header">
+            <a href="/Users/Tony Fang/Downloads/exuomi_portfolio/html/index.html" class="logo">✯  Exuomi</a>
+        </nav>
+
+        <input type="checkbox" id="nav-toggle">
+        <label for="nav-toggle" class="nav-toggle-label">✯</label>
+
+            <ul class="nav-links">
+                <li class="dropdown">
+                    <a href="/Users/Tony Fang/Downloads/exuomi_portfolio/html/index.html">Projects</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/Users/Tony Fang/Downloads/exuomi_portfolio/html/paintings.html">Paintings</a></li>
+                        <li><a href="/Users/Tony Fang/Downloads/exuomi_portfolio/html/architecture.html">Architecture</a></li>
+                        <li><a href="/Users/Tony Fang/Downloads/exuomi_portfolio/html/drawings.html">Drawings</a></li>
+                        <li><a href="/Users/Tony Fang/Downloads/exuomi_portfolio/html/digital.html">Digital</a></li>
+                        <li><a href="/Users/Tony Fang/Downloads/exuomi_portfolio/html/sculptures.html">Sculpture</a></li>
+                    </ul>
+                </li>
+                <li><a href="/Users/Tony Fang/Downloads/exuomi_portfolio/html/about.html">About</a></li>
+                <li><a href="/Users/Tony Fang/Downloads/exuomi_portfolio/html/contact.html">Contact</a></li>
+            </ul> 
+
+
+    </nav>
+
+<div class="mainpic">
+
+    <div class="gallery">
+      <img id="mainImage" class="main-image" src="/Users/Tony Fang/Downloads/exuomi_portfolio/assets/images/aboutPic.png"  />
+    </div>
+    <div class="info">
+      <h1>About</h1>
+      <p> </p>
+      <p>I am a visual artist pursuing my BFA at the University of Ottawa, then (ideally) M.Arch at Harvard GSD. </p>
+      <p>I paint, draw, make 3d models, and more. I mostly work with oils, watercolours, ink, and Rhino 8.</p>
+      <p>Often, I think you should be patient when viewing my work, and search for details. But not too much.</p>
+      <p> </p>
+
+    </div>
+</div>   
+
+
+</body>
+</html>
